@@ -1,0 +1,67 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tselmuunzaya/labs/lab13-autotest
+configfile: pytest.ini
+plugins: platformdirs-4.12.4, hypothesis-6.168.5, cov-7.1.0
+collected 9 items
+
+tests_hypothesis/test_properties.py ........F                            [100%]
+
+=================================== FAILURES ===================================
+________________________ test_total_score_follows_spec _________________________
+
+    @given(
+>       att=wide(-5, 15),
+        lab=wide(-5, 60),
+        quiz1=wide(-5, 15),
+        quiz2=wide(-5, 15),
+        exam=wide(-5, 40),
+    )
+
+tests_hypothesis/test_properties.py:72: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+att = 0.0, lab = 41.0, quiz1 = 0.0, quiz2 = 0.0, exam = 0.0
+
+    @given(
+        att=wide(-5, 15),
+        lab=wide(-5, 60),
+        quiz1=wide(-5, 15),
+        quiz2=wide(-5, 15),
+        exam=wide(-5, 40),
+    )
+    def test_total_score_follows_spec(att, lab, quiz1, quiz2, exam):
+        valid = (
+            0 <= att <= 10
+            and 0 <= lab <= 40
+            and 0 <= quiz1 <= 10
+            and 0 <= quiz2 <= 10
+            and 0 <= exam <= 30
+        )
+        if valid:
+            assert 0 <= calc.total_score(att, lab, quiz1, quiz2, exam) <= 100
+        else:
+>           with pytest.raises(ValueError):
+E           Failed: DID NOT RAISE <class 'ValueError'>
+E           Failing test case: test_total_score_follows_spec(
+E               att=0.0,
+E               lab=41.0,
+E               quiz1=0.0,
+E               quiz2=0.0,
+E               exam=0.0,
+E           )
+
+tests_hypothesis/test_properties.py:89: Failed
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.10.22-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      1     30      1    97%   47
+-----------------------------------------------------
+TOTAL        39      1     30      1    97%
+================================== Hypothesis ==================================
+`git apply .hypothesis/patches/2026-12-13--9dc6a697.patch` to add failing test cases to your code.
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_total_score_follows_spec - F...
+========================= 1 failed, 8 passed in 3.93s ==========================
