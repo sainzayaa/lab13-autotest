@@ -1,0 +1,83 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tselmuunzaya/labs/lab13-autotest
+configfile: pytest.ini
+plugins: platformdirs-4.12.4, hypothesis-6.168.5, cov-7.1.0
+collected 78 items
+
+tests_ai1/test_calc_ai1.py ............................................. [ 57%]
+.........................FF......                                        [100%]
+
+=================================== FAILURES ===================================
+_____________ test_total_score_out_of_range_raises[5-40.01-5-5-15] _____________
+
+att = 5, lab = 40.01, quiz1 = 5, quiz2 = 5, exam = 15
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam"),
+        [
+            # att гадуур (0-10)
+            (-0.01, 20, 5, 5, 15),
+            (10.01, 20, 5, 5, 15),
+            # lab гадуур (0-40)
+            (5, -0.01, 5, 5, 15),
+            (5, 40.01, 5, 5, 15),
+            (10, 50, 10, 10, 30),  # нийлбэр 110 (>100) болох тохиолдол
+            # quiz1 гадуур (0-10)
+            (5, 20, -0.01, 5, 15),
+            (5, 20, 10.01, 5, 15),
+            # quiz2 гадуур (0-10)
+            (5, 20, 5, -0.01, 15),
+            (5, 20, 5, 10.01, 15),
+            # exam гадуур (0-30)
+            (5, 20, 5, 5, -0.01),
+            (5, 20, 5, 5, 30.01),
+        ],
+    )
+    def test_total_score_out_of_range_raises(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc_ai1.py:193: Failed
+_____________ test_total_score_out_of_range_raises[10-50-10-10-30] _____________
+
+att = 10, lab = 50, quiz1 = 10, quiz2 = 10, exam = 30
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam"),
+        [
+            # att гадуур (0-10)
+            (-0.01, 20, 5, 5, 15),
+            (10.01, 20, 5, 5, 15),
+            # lab гадуур (0-40)
+            (5, -0.01, 5, 5, 15),
+            (5, 40.01, 5, 5, 15),
+            (10, 50, 10, 10, 30),  # нийлбэр 110 (>100) болох тохиолдол
+            # quiz1 гадуур (0-10)
+            (5, 20, -0.01, 5, 15),
+            (5, 20, 10.01, 5, 15),
+            # quiz2 гадуур (0-10)
+            (5, 20, 5, -0.01, 15),
+            (5, 20, 5, 10.01, 15),
+            # exam гадуур (0-30)
+            (5, 20, 5, 5, -0.01),
+            (5, 20, 5, 5, 30.01),
+        ],
+    )
+    def test_total_score_out_of_range_raises(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc_ai1.py:193: Failed
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.10.22-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc_ai1.py::test_total_score_out_of_range_raises[5-40.01-5-5-15]
+FAILED tests_ai1/test_calc_ai1.py::test_total_score_out_of_range_raises[10-50-10-10-30]
+========================= 2 failed, 76 passed in 0.18s =========================

@@ -1,0 +1,29 @@
+................................................F.......                 [100%]
+=================================== FAILURES ===================================
+_ test_total_score_rejects_out_of_range_components[parts3-\u041b\u0430\u0431] __
+
+parts = (0, 40.01, 0, 0, 0), message = 'Лаб'
+
+    @pytest.mark.parametrize(
+        ("parts", "message"),
+        [
+            ((-0.01, 0, 0, 0, 0), "Ирц"),
+            ((10.01, 0, 0, 0, 0), "Ирц"),
+            ((0, -0.01, 0, 0, 0), "Лаб"),
+            ((0, 40.01, 0, 0, 0), "Лаб"),
+            ((0, 0, -0.01, 0, 0), "Сорил"),
+            ((0, 0, 10.01, 0, 0), "Сорил"),
+            ((0, 0, 0, -0.01, 0), "Сорил"),
+            ((0, 0, 0, 10.01, 0), "Сорил"),
+            ((0, 0, 0, 0, -0.01), "Шалгалт"),
+            ((0, 0, 0, 0, 30.01), "Шалгалт"),
+        ],
+    )
+    def test_total_score_rejects_out_of_range_components(parts, message):
+>       with pytest.raises(ValueError, match=message):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc_ai2.py:128: Failed
+=========================== short test summary info ============================
+FAILED tests_ai2/test_calc_ai2.py::test_total_score_rejects_out_of_range_components[parts3-\u041b\u0430\u0431]
+1 failed, 55 passed in 0.12s

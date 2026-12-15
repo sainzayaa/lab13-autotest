@@ -1,0 +1,46 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tselmuunzaya/labs/lab13-autotest
+configfile: pytest.ini
+plugins: platformdirs-4.12.4, hypothesis-6.168.5, cov-7.1.0
+collected 56 items
+
+tests_ai2/test_calc_ai2.py ............................................. [ 80%]
+...F.......                                                              [100%]
+
+=================================== FAILURES ===================================
+_ test_total_score_rejects_out_of_range_components[parts3-\u041b\u0430\u0431] __
+
+parts = (0, 40.01, 0, 0, 0), message = 'Лаб'
+
+    @pytest.mark.parametrize(
+        ("parts", "message"),
+        [
+            ((-0.01, 0, 0, 0, 0), "Ирц"),
+            ((10.01, 0, 0, 0, 0), "Ирц"),
+            ((0, -0.01, 0, 0, 0), "Лаб"),
+            ((0, 40.01, 0, 0, 0), "Лаб"),
+            ((0, 0, -0.01, 0, 0), "Сорил"),
+            ((0, 0, 10.01, 0, 0), "Сорил"),
+            ((0, 0, 0, -0.01, 0), "Сорил"),
+            ((0, 0, 0, 10.01, 0), "Сорил"),
+            ((0, 0, 0, 0, -0.01), "Шалгалт"),
+            ((0, 0, 0, 0, 30.01), "Шалгалт"),
+        ],
+    )
+    def test_total_score_rejects_out_of_range_components(parts, message):
+>       with pytest.raises(ValueError, match=message):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc_ai2.py:128: Failed
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.10.22-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+=========================== short test summary info ============================
+FAILED tests_ai2/test_calc_ai2.py::test_total_score_rejects_out_of_range_components[parts3-\u041b\u0430\u0431]
+========================= 1 failed, 55 passed in 0.13s =========================
