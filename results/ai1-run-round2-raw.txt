@@ -1,0 +1,64 @@
+.............FF.......                                                   [100%]
+=================================== FAILURES ===================================
+_ test_total_score_error_messages_and_lab_51_boundary[5-40.01-5-5-15-^\u041b\u0430\u0431 0-40 \u0445\u043e\u043e\u0440\u043e\u043d\u0434$] _
+
+att = 5, lab = 40.01, quiz1 = 5, quiz2 = 5, exam = 15
+expected_pattern = '^Лаб 0-40 хооронд$'
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam", "expected_pattern"),
+        [
+            (-0.01, 20, 5, 5, 15, r"^Ирц 0-10 хооронд$"),
+            (10.01, 20, 5, 5, 15, r"^Ирц 0-10 хооронд$"),
+            (5, -0.01, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 40.01, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 50, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 51, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 20, -0.01, 5, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 10.01, 5, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, -0.01, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, 10.01, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, 5, -0.01, r"^Шалгалт 0-30 хооронд$"),
+            (5, 20, 5, 5, 30.01, r"^Шалгалт 0-30 хооронд$"),
+        ],
+    )
+    def test_total_score_error_messages_and_lab_51_boundary(
+        att, lab, quiz1, quiz2, exam, expected_pattern
+    ):
+>       with pytest.raises(ValueError, match=expected_pattern):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc_ai1_round2.py:54: Failed
+_ test_total_score_error_messages_and_lab_51_boundary[5-50-5-5-15-^\u041b\u0430\u0431 0-40 \u0445\u043e\u043e\u0440\u043e\u043d\u0434$] _
+
+att = 5, lab = 50, quiz1 = 5, quiz2 = 5, exam = 15
+expected_pattern = '^Лаб 0-40 хооронд$'
+
+    @pytest.mark.parametrize(
+        ("att", "lab", "quiz1", "quiz2", "exam", "expected_pattern"),
+        [
+            (-0.01, 20, 5, 5, 15, r"^Ирц 0-10 хооронд$"),
+            (10.01, 20, 5, 5, 15, r"^Ирц 0-10 хооронд$"),
+            (5, -0.01, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 40.01, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 50, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 51, 5, 5, 15, r"^Лаб 0-40 хооронд$"),
+            (5, 20, -0.01, 5, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 10.01, 5, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, -0.01, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, 10.01, 15, r"^Сорил 0-10 хооронд$"),
+            (5, 20, 5, 5, -0.01, r"^Шалгалт 0-30 хооронд$"),
+            (5, 20, 5, 5, 30.01, r"^Шалгалт 0-30 хооронд$"),
+        ],
+    )
+    def test_total_score_error_messages_and_lab_51_boundary(
+        att, lab, quiz1, quiz2, exam, expected_pattern
+    ):
+>       with pytest.raises(ValueError, match=expected_pattern):
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc_ai1_round2.py:54: Failed
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc_ai1_round2.py::test_total_score_error_messages_and_lab_51_boundary[5-40.01-5-5-15-^\u041b\u0430\u0431 0-40 \u0445\u043e\u043e\u0440\u043e\u043d\u0434$]
+FAILED tests_ai1/test_calc_ai1_round2.py::test_total_score_error_messages_and_lab_51_boundary[5-50-5-5-15-^\u041b\u0430\u0431 0-40 \u0445\u043e\u043e\u0440\u043e\u043d\u0434$]
+2 failed, 20 passed in 0.14s

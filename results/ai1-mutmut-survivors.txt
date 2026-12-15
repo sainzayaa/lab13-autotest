@@ -1,0 +1,74 @@
+# calc.x_gpa__mutmut_2: survived
+--- calc.py
++++ calc.py
+@@ -1,4 +1,4 @@
+ def gpa(scores):
+     if not scores:
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError(None)
+     return sum(_POINTS[letter_grade(s)] for s in scores) / len(scores)
+# calc.x_gpa__mutmut_5: survived
+--- calc.py
++++ calc.py
+@@ -1,4 +1,4 @@
+ def gpa(scores):
+     if not scores:
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError("ДҮНГҮЙ ГОЛЧ БОДОХ БОЛОМЖГҮЙ")
+     return sum(_POINTS[letter_grade(s)] for s in scores) / len(scores)
+# calc.x_scholarship__mutmut_9: survived
+--- calc.py
++++ calc.py
+@@ -1,6 +1,6 @@
+ def scholarship(gpa_val, credits, has_violation):
+     if gpa_val < 0 or gpa_val > 4 or credits < 0:
+-        raise ValueError("Буруу оролт")
++        raise ValueError(None)
+     if has_violation:
+         return 0
+     if gpa_val >= 3.8 and credits >= 15:
+# calc.x_total_score__mutmut_6: survived
+--- calc.py
++++ calc.py
+@@ -1,6 +1,6 @@
+ def total_score(att, lab, quiz1, quiz2, exam):
+     if att < 0 or att > 10:
+-        raise ValueError("Ирц 0-10 хооронд")
++        raise ValueError(None)
+     if lab < 0 or lab > 50:
+         raise ValueError("Лаб 0-40 хооронд")
+     if quiz1 < 0 or quiz1 > 10 or quiz2 < 0 or quiz2 > 10:
+# calc.x_total_score__mutmut_14: survived
+--- calc.py
++++ calc.py
+@@ -1,7 +1,7 @@
+ def total_score(att, lab, quiz1, quiz2, exam):
+     if att < 0 or att > 10:
+         raise ValueError("Ирц 0-10 хооронд")
+-    if lab < 0 or lab > 50:
++    if lab < 0 or lab > 51:
+         raise ValueError("Лаб 0-40 хооронд")
+     if quiz1 < 0 or quiz1 > 10 or quiz2 < 0 or quiz2 > 10:
+         raise ValueError("Сорил 0-10 хооронд")
+# calc.x_total_score__mutmut_30: survived
+--- calc.py
++++ calc.py
+@@ -4,7 +4,7 @@
+     if lab < 0 or lab > 50:
+         raise ValueError("Лаб 0-40 хооронд")
+     if quiz1 < 0 or quiz1 > 10 or quiz2 < 0 or quiz2 > 10:
+-        raise ValueError("Сорил 0-10 хооронд")
++        raise ValueError(None)
+     if exam < 0 or exam > 30:
+         raise ValueError("Шалгалт 0-30 хооронд")
+     return att + lab + quiz1 + quiz2 + exam
+# calc.x_total_score__mutmut_39: survived
+--- calc.py
++++ calc.py
+@@ -6,5 +6,5 @@
+     if quiz1 < 0 or quiz1 > 10 or quiz2 < 0 or quiz2 > 10:
+         raise ValueError("Сорил 0-10 хооронд")
+     if exam < 0 or exam > 30:
+-        raise ValueError("Шалгалт 0-30 хооронд")
++        raise ValueError(None)
+     return att + lab + quiz1 + quiz2 + exam

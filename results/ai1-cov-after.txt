@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.10.22, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/tselmuunzaya/labs/lab13-autotest
+configfile: pytest.ini
+plugins: platformdirs-4.12.4, hypothesis-6.168.5, cov-7.1.0
+collected 100 items
+
+tests_ai1/test_calc_ai1.py ............................................. [ 45%]
+.........................xx......                                        [ 78%]
+tests_ai1/test_calc_ai1_round2.py .............xx.......                 [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.10.22-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+======================== 96 passed, 4 xfailed in 0.20s =========================
