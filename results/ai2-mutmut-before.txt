@@ -1,0 +1,28 @@
+⠋ Generating mutants
+    done in 146ms (1 files mutated, 0 ignored, 0 unmodified)
+⠙ Running stats     ⠹ Running stats⠸ Running stats
+    done
+
+    done
+⠼ Running forced fail test
+    done
+Running mutation testing
+⠴ 1/107  🎉 1 🫥 0  ⏰ 0  🤔 0  🙁 0  🔇 0  🧙 0⠦ 17/107  🎉 11 🫥 0  ⏰ 0  🤔 0  🙁 6  🔇 0  🧙 0⠧ 32/107  🎉 24 🫥 0  ⏰ 0  🤔 0  🙁 8  🔇 0  🧙 0⠇ 44/107  🎉 34 🫥 0  ⏰ 0  🤔 0  🙁 10  🔇 0  🧙 0⠏ 57/107  🎉 43 🫥 0  ⏰ 0  🤔 0  🙁 14  🔇 0  🧙 0⠋ 68/107  🎉 53 🫥 0  ⏰ 0  🤔 0  🙁 15  🔇 0  🧙 0⠙ 82/107  🎉 66 🫥 0  ⏰ 0  🤔 0  🙁 16  🔇 0  🧙 0⠹ 95/107  🎉 78 🫥 0  ⏰ 0  🤔 0  🙁 17  🔇 0  🧙 0⠸ 107/107  🎉 90 🫥 0  ⏰ 0  🤔 0  🙁 17  🔇 0  🧙 0
+120.81 mutations/second
+    calc.x_letter_grade__mutmut_6: survived
+    calc.x_gpa__mutmut_2: survived
+    calc.x_gpa__mutmut_3: survived
+    calc.x_gpa__mutmut_4: survived
+    calc.x_gpa__mutmut_5: survived
+    calc.x_scholarship__mutmut_3: survived
+    calc.x_scholarship__mutmut_4: survived
+    calc.x_scholarship__mutmut_9: survived
+    calc.x_scholarship__mutmut_10: survived
+    calc.x_scholarship__mutmut_11: survived
+    calc.x_scholarship__mutmut_12: survived
+    calc.x_total_score__mutmut_7: survived
+    calc.x_total_score__mutmut_13: survived
+    calc.x_total_score__mutmut_14: survived
+    calc.x_total_score__mutmut_16: survived
+    calc.x_total_score__mutmut_31: survived
+    calc.x_total_score__mutmut_40: survived

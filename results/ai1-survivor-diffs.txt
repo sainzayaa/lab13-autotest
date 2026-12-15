@@ -1,0 +1,78 @@
+## calc.x_letter_grade__mutmut_6
+-        raise ValueError(f"Оноо 0-100 хооронд байх ёстой: {score}")
++        raise ValueError(None)
+## calc.x_gpa__mutmut_2
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError(None)
+## calc.x_gpa__mutmut_3
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError("XXДүнгүй голч бодох боломжгүйXX")
+## calc.x_gpa__mutmut_4
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError("дүнгүй голч бодох боломжгүй")
+## calc.x_gpa__mutmut_5
+-        raise ValueError("Дүнгүй голч бодох боломжгүй")
++        raise ValueError("ДҮНГҮЙ ГОЛЧ БОДОХ БОЛОМЖГҮЙ")
+## calc.x_scholarship__mutmut_9
+-        raise ValueError("Буруу оролт")
++        raise ValueError(None)
+## calc.x_scholarship__mutmut_10
+-        raise ValueError("Буруу оролт")
++        raise ValueError("XXБуруу оролтXX")
+## calc.x_scholarship__mutmut_11
+-        raise ValueError("Буруу оролт")
++        raise ValueError("буруу оролт")
+## calc.x_scholarship__mutmut_12
+-        raise ValueError("Буруу оролт")
++        raise ValueError("БУРУУ ОРОЛТ")
+## calc.x_total_score__mutmut_6
+-        raise ValueError("Ирц 0-10 хооронд")
++        raise ValueError(None)
+## calc.x_total_score__mutmut_7
+-        raise ValueError("Ирц 0-10 хооронд")
++        raise ValueError("XXИрц 0-10 хоорондXX")
+## calc.x_total_score__mutmut_8
+-        raise ValueError("Ирц 0-10 хооронд")
++        raise ValueError("ирц 0-10 хооронд")
+## calc.x_total_score__mutmut_9
+-        raise ValueError("Ирц 0-10 хооронд")
++        raise ValueError("ИРЦ 0-10 ХООРОНД")
+## calc.x_total_score__mutmut_14
+-    if lab < 0 or lab > 50:
++    if lab < 0 or lab > 51:
+## calc.x_total_score__mutmut_15
+-        raise ValueError("Лаб 0-40 хооронд")
++        raise ValueError(None)
+## calc.x_total_score__mutmut_16
+-        raise ValueError("Лаб 0-40 хооронд")
++        raise ValueError("XXЛаб 0-40 хоорондXX")
+## calc.x_total_score__mutmut_17
+-        raise ValueError("Лаб 0-40 хооронд")
++        raise ValueError("лаб 0-40 хооронд")
+## calc.x_total_score__mutmut_18
+-        raise ValueError("Лаб 0-40 хооронд")
++        raise ValueError("ЛАБ 0-40 ХООРОНД")
+## calc.x_total_score__mutmut_30
+-        raise ValueError("Сорил 0-10 хооронд")
++        raise ValueError(None)
+## calc.x_total_score__mutmut_31
+-        raise ValueError("Сорил 0-10 хооронд")
++        raise ValueError("XXСорил 0-10 хоорондXX")
+## calc.x_total_score__mutmut_32
+-        raise ValueError("Сорил 0-10 хооронд")
++        raise ValueError("сорил 0-10 хооронд")
+## calc.x_total_score__mutmut_33
+-        raise ValueError("Сорил 0-10 хооронд")
++        raise ValueError("СОРИЛ 0-10 ХООРОНД")
+## calc.x_total_score__mutmut_39
+-        raise ValueError("Шалгалт 0-30 хооронд")
++        raise ValueError(None)
+## calc.x_total_score__mutmut_40
+-        raise ValueError("Шалгалт 0-30 хооронд")
++        raise ValueError("XXШалгалт 0-30 хоорондXX")
+## calc.x_total_score__mutmut_41
+-        raise ValueError("Шалгалт 0-30 хооронд")
++        raise ValueError("шалгалт 0-30 хооронд")
+## calc.x_total_score__mutmut_42
+-        raise ValueError("Шалгалт 0-30 хооронд")
++        raise ValueError("ШАЛГАЛТ 0-30 ХООРОНД")

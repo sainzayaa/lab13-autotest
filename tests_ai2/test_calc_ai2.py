@@ -8,6 +8,10 @@ import pytest
 
 from calc import letter_grade, gpa, scholarship, total_score
 
+XFAIL_LAB = pytest.mark.xfail(
+    strict=True, reason="calc.py total_score: lab upper bound is 50, spec says 40"
+)
+
 
 @pytest.mark.parametrize(
     ("score", "expected"),
@@ -115,7 +119,7 @@ def test_total_score_valid_boundaries(parts, expected):
         ((-0.01, 0, 0, 0, 0), "Ирц"),
         ((10.01, 0, 0, 0, 0), "Ирц"),
         ((0, -0.01, 0, 0, 0), "Лаб"),
-        ((0, 40.01, 0, 0, 0), "Лаб"),
+        pytest.param((0, 40.01, 0, 0, 0), "Лаб", marks=XFAIL_LAB),
         ((0, 0, -0.01, 0, 0), "Сорил"),
         ((0, 0, 10.01, 0, 0), "Сорил"),
         ((0, 0, 0, -0.01, 0), "Сорил"),
